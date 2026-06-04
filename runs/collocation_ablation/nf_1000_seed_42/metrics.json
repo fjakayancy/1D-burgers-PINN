@@ -1,0 +1,16 @@
+{
+  "relative_l2": 0.500649980948483,
+  "snapshot_mae_t075": 0.09062831952937901,
+  "eval_residual_mse": 0.069637231528759,
+  "parameters": 16897,
+  "epochs": 3000,
+  "lbfgs_iters": 0,
+  "n_initial": 100,
+  "n_boundary_total": 200,
+  "n_f": 1000,
+  "lambda_f": 1.0,
+  "width": 64,
+  "depth": 5,
+  "nu": 0.003183098861837907,
+  "train_seconds": 21.29172444343567
+}

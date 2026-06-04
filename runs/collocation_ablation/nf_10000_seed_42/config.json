@@ -1,0 +1,19 @@
+{
+  "run_name": "nf_10000_seed_42",
+  "output_dir": "runs\\collocation_ablation",
+  "epochs": 3000,
+  "lr": 0.001,
+  "width": 64,
+  "depth": 5,
+  "n_initial": 100,
+  "n_boundary": 100,
+  "n_f": 10000,
+  "lambda_f": 1.0,
+  "nu": 0.003183098861837907,
+  "seed": 42,
+  "eval_nx": 256,
+  "eval_nt": 201,
+  "ref_nx_internal": 1024,
+  "plot_every": 120,
+  "lbfgs_iters": 0
+}
